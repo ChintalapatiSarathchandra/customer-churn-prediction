@@ -1,0 +1,10 @@
+
+flask
+numpy
+pandas
+scikit-learn
+xgboost
+gunicorn
+matplotlib
+seaborn
+pickle-mixin
